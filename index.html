@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise 💖</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Cute Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</head>
+<body onclick="document.querySelector('audio').play()">
+<!-- MUSIC -->
+<audio autoplay loop>
+  <source src="music/tumhotoh.mp3" type="audio/mp3">
+</audio>
+
+<!-- FLOATING STICKERS -->
+<img src="sticker/flower.png" class="floating sticker1">
+<img src="sticker/heart.png" class="floating sticker2">
+<img src="sticker/star.png" class="floating sticker3">
+<img src="sticker/balloon.png" class="floating sticker4">
+
+<!-- LOADING SCREEN -->
+<div id="loadingScreen">
+
+  <div class="loader-heart">💖</div>
+
+  <h1>loading your surprise...</h1>
+
+</div>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+
+  <div class="letter-box">
+
+    <h1>Happy Birthday, Love 🎂</h1>
+
+    <p>do you wanna open your gift?</p>
+
+    <img src="https://cdn-icons-png.flaticon.com/512/4213/4213958.png"
+    class="gift">
+
+    <div class="buttons">
+
+      <button class="yes-btn"
+      onclick="openGift()">
+      YES 💖
+      </button>
+
+      <button class="no-btn"
+      onclick="showNoPage()">
+      NO 😭
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- NO PAGE -->
+<section class="page" id="noPage">
+
+  <div class="letter-box">
+
+    <img src="stickers/sad-sticker.png"
+    class="sad-sticker">
+
+    <h1>aww why? 😭</h1>
+
+    <p>
+      i put so much effort here...
+      pleaseee 💔
+    </p>
+
+    <button onclick="backHome()">
+      PLEASE TRY AGAIN 🥺
+    </button>
+
+  </div>
+
+</section>
+
+<!-- SCRAPBOOK PAGE -->
+<section class="page" id="scrapbookPage">
+
+  <h1 class="scrapbook-title">
+    Click on each photo 💌
+  </h1>
+
+  <div class="scrapbook">
+
+    <!-- PHOTO 1 -->
+    <div class="photo p1"
+    onclick="openNote(1)">
+
+      <img src="photos/momanddad.jpeg">
+
+    </div>
+
+    <!-- PHOTO 2 -->
+    <div class="photo p2"
+    onclick="openNote(2)">
+
+      <img src="photos/momandme.jpeg">
+
+    </div>
+
+    <!-- PHOTO 3 -->
+    <div class="photo p3"
+    onclick="openNote(3)">
+
+      <img src="photos/momandniki.jpeg">
+
+    </div>
+
+    <!-- PHOTO 4 -->
+    <div class="photo p4"
+    onclick="openNote(4)">
+
+      <img src="photos/fampic.jpeg">
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- NOTE 1 -->
+<section class="page note-page" id="note1">
+
+  <div class="note-box">
+
+    <h1>💌</h1>
+
+    <p>
+      EDIT NOTE 1 HERE
+    </p>
+
+    <button onclick="goBack()">
+      BACK
+    </button>
+
+  </div>
+
+</section>
+
+<!-- NOTE 2 -->
+<section class="page note-page" id="note2">
+
+  <div class="note-box">
+
+    <h1>🌸</h1>
+
+    <p>
+      EDIT NOTE 2 HERE
+    </p>
+
+    <button onclick="goBack()">
+      BACK
+    </button>
+
+  </div>
+
+</section>
+
+<!-- NOTE 3 -->
+<section class="page note-page" id="note3">
+
+  <div class="note-box">
+
+    <h1>🎀</h1>
+
+    <p>
+      EDIT NOTE 3 HERE
+    </p>
+
+    <button onclick="goBack()">
+      BACK
+    </button>
+
+  </div>
+
+</section>
+
+<!-- NOTE 4 -->
+<section class="page note-page" id="note4">
+
+  <div class="note-box">
+
+    <h1>🐈</h1>
+
+    <p>
+      EDIT NOTE 4 HERE
+    </p>
+
+    <button onclick="goBack()">
+      BACK
+    </button>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,294 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  overflow:hidden;
+  font-family:'Fredoka', sans-serif;
+  background:#ff4d6d;
+  color:white;
+}
+
+/* LOADING */
+
+#loadingScreen{
+  position:fixed;
+  width:100%;
+  height:100vh;
+  background:#ff4d6d;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  z-index:9999;
+}
+
+.loader-heart{
+  font-size:70px;
+  animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.2);}
+  100%{transform:scale(1);}
+}
+
+/* PAGES */
+
+.page{
+  position:absolute;
+  width:100%;
+  height:100vh;
+
+  display:none;
+
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+
+  padding:20px;
+
+  transition:1s;
+}
+
+.active{
+  display:flex;
+}
+
+/* LETTER BOX */
+
+.letter-box,
+.note-box{
+  background:rgba(255,255,255,0.2);
+  backdrop-filter:blur(12px);
+
+  padding:40px;
+
+  border-radius:30px;
+
+  text-align:center;
+
+  max-width:700px;
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+  animation:fadeUp 1s;
+}
+
+@keyframes fadeUp{
+  from{
+    transform:translateY(30px);
+    opacity:0;
+  }
+
+  to{
+    transform:translateY(0);
+    opacity:1;
+  }
+}
+
+/* GIFT */
+
+.gift{
+  width:220px;
+  margin:25px;
+  transition:0.4s;
+}
+
+.gift:hover{
+  transform:scale(1.1) rotate(5deg);
+}
+
+/* BUTTONS */
+
+button{
+  border:none;
+  padding:15px 35px;
+  border-radius:40px;
+  font-size:18px;
+  margin:10px;
+  cursor:pointer;
+  transition:0.4s;
+  font-family:'Fredoka', sans-serif;
+}
+
+button:hover{
+  transform:scale(1.08);
+}
+
+.yes-btn{
+  background:#b7ffb7;
+}
+
+.no-btn{
+  background:#ffd1d1;
+}
+
+/* SCRAPBOOK */
+
+.scrapbook{
+  margin: top 40px;
+  position:relative;
+  width:90%;
+  height:80vh;
+}
+
+.photo{
+  position:absolute;
+
+  width:230px;
+  height:230px;
+
+  background:white;
+
+  padding:10px;
+
+  border-radius:20px;
+
+  cursor:pointer;
+
+  transition:0.4s;
+
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:15px;
+}
+
+.photo:hover{
+  transform:scale(1.08) rotate(2deg);
+}
+
+/* SCRAPBOOK POSITIONS */
+
+.p1{
+  top:10%;
+  left:12%;
+  transform:rotate(-10deg);
+}
+
+.p2{
+  top:20%;
+  right:12%;
+  transform:rotate(8deg);
+}
+
+.p3{
+  bottom:8%;
+  left:18%;
+  transform:rotate(7deg);
+}
+
+.p4{
+  bottom:8%;
+  right:18%;
+  transform:rotate(-8deg);
+}
+
+/* NOTES */
+
+.note-box p{
+  margin-top:20px;
+  line-height:1.8;
+  font-size:20px;
+}
+
+/* FLOATING STICKERS */
+
+.floating{
+  position:absolute;
+  width:120px;
+  z-index:5;
+  opacity:0.9;
+  animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-15px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+}
+
+.sticker1{
+  top:5%;
+  left:3%;
+}
+
+.sticker2{
+  top:8%;
+  right:5%;
+}
+
+.sticker3{
+  bottom:8%;
+  left:5%;
+}
+
+.sticker4{
+  bottom:5%;
+  right:8%;
+}
+
+/* TITLES */
+
+h1{
+  font-size:clamp(2rem, 5vw, 3rem);
+}
+
+p{
+  font-size:1rem;
+  margin-top:10px;
+}
+
+.scrapbook-title{
+
+  margin-bottom:20px;
+
+  text-align:center;
+
+  width:90%;
+
+  line-height:1.3;
+
+  font-size:3rem;
+
+  word-wrap:break-word;
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .photo{
+    width:160px;
+    height:160px;
+  }
+
+ h1{
+  font-size:clamp(2rem, 5vw, 3rem);
+}
+
+}
+html, body{
+  overflow-x:hidden;
+}
+img{
+  max-width:100%;
+}
